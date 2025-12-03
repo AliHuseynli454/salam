@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    height:100px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+
+    display: flex;
+    align-items: center;
+}
+
+.navbar ul {
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    font-size: 19px;
+    color: rgb(32, 25, 25);
+    text-decoration: none;
+}
+.navbar ul li a:hover {
+    color: pink;
+}
+
+.icon {
+   
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.icon .gizli{
+    display: none;
+}
+
+.icon span {
+    color: red;
+}
+.Hero{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    background-image: url("/assets/image/hero-2.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.flowers{
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    font-family: "Libre Baskerville";
+}
+
+.text{
+    width: 30%;
+    margin-top: 20%;
+}
+.flowers span{
+    font-size: 16px;
+    font-weight: 700;
+}
+.flowers h2{
+    color: #111111;
+    font-size: 43px;
+    line-height: 60px;
+    margin-bottom: 28px;
+    position: relative;
+}
+.shop{
+    width: 40%;
+    background-color: #F45D96;
+    color: white;
+    font-size: 15px;
+    padding: 14px 25px;
+    border-radius: 50px;
+    border: none;
+}
+
+@media screen and (min-width:300px) and (max-width:576px){
+    .navbar ul{
+        display: none;
+    }
+    .icon {
+        display: none;    
+    }
+
+    .icon .gizli{
+        display: block;
+    }
+}
+@media screen and (min-width:576px) and (max-width:900px){
+    .navbar ul{
+        display: none;
+    }
+    .icon {
+        display: none;    
+    }
+
+    .icon .gizli{
+        display: block;
+    }
+}
